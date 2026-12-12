@@ -1,0 +1,117 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #142b49;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.report-form-section {
+  padding: 75px 20px;
+  background: #f5f8fc;
+}
+
+.form-heading {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.form-heading h2 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.form-heading p {
+  color: #74849a;
+  line-height: 1.7;
+}
+
+.issue-form {
+  max-width: 650px;
+  margin: auto;
+  padding: 30px;
+  background: white;
+  border: 1px solid #e7edf5;
+  border-radius: 10px;
+}
+
+.issue-form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #142b49;
+}
+
+.issue-form input,
+.issue-form textarea,
+.issue-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce4ef;
+  border-radius: 5px;
+  background: white;
+  color: #142b49;
+}
+
+.issue-form textarea {
+  resize: vertical;
+}
+
+.issue-form input:focus,
+.issue-form textarea:focus,
+.issue-form select:focus {
+  outline: 2px solid darkgreen;
+  border-color: green;
+}
+
+.issue-form button {
+  margin-top: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-message {
+  padding: 12px;
+  color: #20a827;
+  background: #edf4ff;
+  border-radius: 5px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .issue-form {
+    padding: 20px;
+  }
+
+  .form-heading h2 {
+    font-size: 28px;
+  }
+}
